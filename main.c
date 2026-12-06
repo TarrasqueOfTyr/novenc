@@ -1,3 +1,8 @@
+/*
+ * novenc - One-shot PS5 payload to disable background video recording
+ * Based on hush by disco-trooper (https://github.com/disco-trooper/hush)
+ * Licensed under GNU GPL-3.0 (see LICENSE)
+ */
 #include <stdint.h>
 #include <string.h>
 #include <sys/types.h>
