@@ -31,6 +31,7 @@ jobs:
       - name: Build novenc.elf
         env:
           CC: clang-14
+          LD: ld.lld-14
           PS5_PAYLOAD_SDK: /tmp/ps5-payload-sdk
         run: |
           chmod +x build.sh
